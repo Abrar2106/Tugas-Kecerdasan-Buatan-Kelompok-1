@@ -1,4 +1,4 @@
-# ⚙️ Smart Predictive Maintenance Assistant
+#  Smart Predictive Maintenance Assistant
 
 **Proyek Akhir Mata Kuliah TEE3153 Kecerdasan Buatan — Kelompok 1**  
 Program Studi Teknik Elektro, Universitas Sumatera Utara
@@ -7,12 +7,12 @@ Sistem klasifikasi berbasis *Machine Learning* untuk memprediksi potensi kegagal
 
 ---
 
-## 📋 Deskripsi Proyek
+##  Deskripsi Proyek
 Kegagalan mesin yang tidak terduga dapat menyebabkan *downtime* produksi dan kerugian biaya yang signifikan. Proyek ini membangun *pipeline* pemelajaran mesin ujung-ke-ujung (*end-to-end*) untuk memprediksi status operasi mesin (`0` = Normal, `1` = Failure) menggunakan data sensor suhu, kecepatan putaran, torsi, dan keausan pahat/alat (*tool wear*).
 
 ---
 
-## 📊 Dataset & Rekayasa Fitur
+##  Dataset & Rekayasa Fitur
 Proyek ini menggunakan **AI4I 2020 Predictive Maintenance Dataset** (Matzka, 2020) dari [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset).
 
 * **Dimensi Data:** 10.000 baris data operasional mesin (tanpa *missing value* maupun duplikat).
@@ -36,7 +36,7 @@ Proyek ini menggunakan **AI4I 2020 Predictive Maintenance Dataset** (Matzka, 202
 
 ---
 
-## 🔍 Alur Kerja Proyek (*Workflow*)
+##  Alur Kerja Proyek (*Workflow*)
 1. **Load Data & Pengecekan:** Memuat dataset AI4I 2020 dan memverifikasi integritas data.
 2. **Exploratory Data Analysis (EDA):** Menganalisis ketimpangan kelas target, rasio kegagalan berdasarkan tipe produk (`L`, `M`, `H`), distribusi KDE setiap fitur, matriks korelasi, serta *failure rate* pada berbagai rentang nilai fitur.
 3. **Preprocessing & Train-Test Split:** Membagi dataset secara terstratifikasi (`80%` latih, `20%` uji = 2.000 sampel) serta menerapkan `StandardScaler` pada fitur numerik dan `OneHotEncoder` pada fitur `Type` melalui `ColumnTransformer`.
@@ -47,7 +47,7 @@ Proyek ini menggunakan **AI4I 2020 Predictive Maintenance Dataset** (Matzka, 202
 
 ---
 
-## 📈 Ringkasan Hasil Evaluasi
+##  Ringkasan Hasil Evaluasi
 Pada pengujian menggunakan *test set* (2.000 sampel), model terpilih (**Gradient Boosting** dengan *threshold* terkalibrasi $\approx 0,61$) menghasilkan performa sebagai berikut:
 
 * **PR-AUC:** `0.883`
@@ -62,7 +62,7 @@ Berdasarkan *Permutation Importance*, fitur paling berpengaruh terhadap prediksi
 
 ---
 
-## 🛠️ Teknologi & Pustaka
+##  Teknologi & Pustaka
 * **Bahasa Pemrograman:** Python 3
 * **Komputasi & Manipulasi Data:** `numpy`, `pandas`, `joblib`
 * **Machine Learning:** `scikit-learn`
@@ -71,7 +71,7 @@ Berdasarkan *Permutation Importance*, fitur paling berpengaruh terhadap prediksi
 
 ---
 
-## 🚀 Cara Menjalankan Proyek
+##  Cara Menjalankan Proyek
 
 ### 1. Instalasi Dependensi
 Pastikan Python 3 sudah terpasang, kemudian instal seluruh pustaka yang diperlukan:
@@ -89,7 +89,7 @@ Jalankan sel pada bagian **Jalankan aplikasi Gradio** untuk membuka antarmuka we
 
 ---
 
-## ⚠️ Keterbatasan & Pengembangan Lanjutan
+##  Keterbatasan & Pengembangan Lanjutan
 
 ### Keterbatasan
 * Dataset memiliki rasio kegagalan yang rendah (~3,39%), sehingga performa pada kondisi mesin nyata di lapangan tetap memerlukan kalibrasi ulang.
@@ -104,5 +104,5 @@ Jalankan sel pada bagian **Jalankan aplikasi Gradio** untuk membuka antarmuka we
 
 ---
 
-## 📚 Referensi
+##  Referensi
 * Matzka, S. (2020). *AI4I 2020 Predictive Maintenance Dataset*. UCI Machine Learning Repository. https://doi.org/10.24432/C5HS5C
